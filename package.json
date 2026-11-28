@@ -1,0 +1,22 @@
+{
+  "name": "clientcast",
+  "version": "1.2.1",
+  "private": true,
+  "description": "Record a client screenshare in OBS and upload it to that client's Google Drive folder.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node service/server.js",
+    "dev": "CLIENTCAST_DEV=1 node service/server.js",
+    "test": "node --test tests/service/*.test.js",
+    "test:integration": "node --test tests/integration/*.test.js",
+    "test:swift": "cd mac && swift run -c debug ClientCastKitTests",
+    "test:all": "npm test && npm run test:swift && npm run test:integration",
+    "build:app": "bash scripts/build-app.sh",
+    "open:chrome": "node scripts/open-in-chrome.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClientCast</title>
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="shell">
+  <nav class="sidebar" aria-label="Main">
+    <div class="brand"><img src="/icon.svg" alt="" width="28" height="28"><span>ClientCast</span></div>
+    <a href="#/record" data-nav="record">Record</a>
+    <a href="#/clients" data-nav="clients">Clients</a>
+    <a href="#/uploads" data-nav="uploads">Uploads <span class="nav-badge" id="nav-uploads-badge" hidden></span></a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+    <div class="sidebar-status">
+      <div class="pill" id="pill-obs" data-state="unknown"><span class="dot"></span><span class="pill-text">OBS</span></div>
+      <div class="pill" id="pill-drive" data-state="unknown"><span class="dot"></span><span class="pill-text">Drive</span></div>
+      <div class="pill" id="pill-service" data-state="ok" hidden><span class="dot"></span><span class="pill-text">Reconnecting…</span></div>
+    </div>
+  </nav>
+  <main id="page" class="page" tabindex="-1"></main>
+</div>
+<div id="toasts" class="toasts" aria-live="polite"></div>
+<script src="/app.js"></script>
+</body>
+</html>

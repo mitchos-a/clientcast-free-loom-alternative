@@ -1,0 +1,7 @@
+node_modules/
+dist/
+mac/.build/
+*.log
+.DS_Store
+/tmp/
+archive/
